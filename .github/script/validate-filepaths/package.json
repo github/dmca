@@ -20,11 +20,12 @@
     "lodash": "^4.18.1"
   },
   "overrides": {
-    "minimatch": "^10.2.1",
+    "minimatch": "11.0.8",
     "brace-expansion": "5.0.12",
     "browserslist": "^4.28.7",
     "baseline-browser-mapping": "^2.11.0",
     "@babel/core": "^7.29.6",
-    "uuid": "^11.1.1"
+    "uuid": "^11.1.1",
+    "cross-spawn": "7.1.0"
   }
 }
